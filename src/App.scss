@@ -1,0 +1,25 @@
+@use "./colors.scss" as colors;
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  background: colors.$color_bg_main;
+
+  * {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 110%;
+  }
+
+  #root {
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+  }
+
+  .search-panel {
+    height: 60px;
+  }
+}
